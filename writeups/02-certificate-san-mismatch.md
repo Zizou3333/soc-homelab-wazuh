@@ -20,6 +20,8 @@ ERROR 9025: Enrollment token refused: address not in certificate SAN
 
 Agents could not register with the manager.
 
+
+
 ## Root cause
 Wazuh agents and the manager communicate over TLS. The manager presents a certificate to prove its identity, and the certificate contains a field called the SAN (Subject Alternative Name) that lists the addresses the certificate is valid for.
 
