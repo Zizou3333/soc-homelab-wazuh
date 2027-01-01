@@ -4,7 +4,7 @@ A hands-on home lab where I build a small SOC environment, run real attacks agai
 
 ## Overview
 
-The goal is to practice the full blue team workflow: attack, detect, triage, lessons learned.
+The goal is to practice the full blue team workflow : attack, detect, triage, lessons learned.
 
 I deploy a Wazuh SIEM, enroll agents on two machines, launch attacks from an attacker VM, then investigate the resulting alerts. For each one I answer the same questions: who, what, when, from where, and whether the attack actually succeeded.
 
