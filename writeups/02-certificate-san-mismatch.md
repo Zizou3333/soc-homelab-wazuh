@@ -20,6 +20,7 @@ ERROR 9025: Enrollment token refused: address not in certificate SAN
 
 Agents could not register with the manager.
 
+<img width="967" height="30" alt="image" src="https://github.com/user-attachments/assets/654b0cf7-d1c8-452e-b2c7-c1e2e44a3ed6" />
 
 
 ## Root cause
@@ -38,8 +39,14 @@ A certificate is signed by a CA, and the signature covers the whole content, inc
 6. Started the manager service again (systemctl start wazuh-manager), now running with the new certificates.
 7. Tested the fix by recreating the enrollment token pointed at 192.168.64.30, the exact action that had failed before.
 
+<img width="501" height="46" alt="image" src="https://github.com/user-attachments/assets/7721c520-5f4b-4e80-96ab-a82d329e6d4b" />
+
+
 ## Verification
 The enrollment token was created successfully, with no 9025 error. That confirmed the new certificate's SAN now matched the manager's address, and agents were able to enroll again.
+
+<img width="1565" height="205" alt="image" src="https://github.com/user-attachments/assets/82a9b950-7b2f-4061-83d0-e3cc0eff81ce" />
+
 
 ## What I learned
 - A TLS certificate proves a host's identity and is only valid for the addresses listed in its SAN.
