@@ -62,11 +62,11 @@ Raw log sample: `PAM ... authentication failures; ... rhost=192.168.64.20 user=z
 
 I worked the alert like a real ticket and answered it from the dashboard.
 
-1. How many attempts? Around 190 failures spiking in a few seconds, so automated, not human error.
+1. How many attempts? Around 210 failures spiking in a few seconds, so automated, not human error.
 2. Source? A single IP (192.168.64.20) hammering one host.
 3. Targeted account(s)? Only `zizou`, confirmed with a terms aggregation on `related.user`.
 4. Did any attempt succeed? No. Important nuance: a successful login would not be tagged as Brute Force, so to be sure I checked every authentication event from the source, not just the brute force view. All of them were failures.
-5. Verdict: true positive (real attack pattern), but benign here since the source is my own attacker VM.
+5. Verdict: true positive, but benign here since the source is my own attacker VM.
 
 In a real environment the next steps would be containment (block the source IP, disable or reset the account if it was compromised), then hardening (SSH key authentication instead of passwords, fail2ban, MFA).
 
