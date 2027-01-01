@@ -32,7 +32,7 @@ hydra -l zizou -P pass.txt ssh://192.168.64.10
 <img width="1050" height="228" alt="image" src="https://github.com/user-attachments/assets/835b58e6-cef7-4277-8f2a-b59f31629788" />
 
 
-Flag logic:
+Flag logic :
 - `-l` is a single login, `-L` is a list of logins
 - `-p` is a single password, `-P` is a password list
 - `ssh://IP` is the target service and host
@@ -46,7 +46,7 @@ Wazuh correlated the repeated failures into a single Brute Force finding, mapped
 <img width="1904" height="895" alt="image" src="https://github.com/user-attachments/assets/31e1fff8-a6fd-4c8c-9439-ca00407ead00" />
 
 
-The key fields from the alert:
+The key fields from the alert :
 - `event.action`: authentication-failure (a failed login)
 - `event.outcome`: failure (the attempt did not succeed)
 - `source.ip`: 192.168.64.20 (the attacker, Kali)
@@ -72,7 +72,7 @@ In a real environment the next steps would be containment (block the source IP, 
 
 ## Key finding: the host-based blind spot
 
-I also ran a stealth port scan from Kali:
+I also ran a stealth port scan from Kali       :
 
 ```bash
 sudo nmap -sS -p- 192.168.64.10
