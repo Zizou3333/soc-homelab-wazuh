@@ -1,9 +1,6 @@
 # soc-homelab-wazuh
 Home SOC lab : attack, detect and analyze with Wazuh
 
-
-SOC Home Lab — Detection Engineering with Wazuh
-
 A hands-on home lab where I build a small SOC environment, run real attacks against it, and detect and analyze them with a SIEM. Each write-up follows one attack from execution to detection to analysis, the way a Tier 1 SOC analyst would work a ticket.
 
 Built and documented by Zinédine Osmane while preparing for the CompTIA Security+ (SY0-701) and targeting a SOC analyst role.
