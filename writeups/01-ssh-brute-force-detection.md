@@ -43,6 +43,9 @@ Result: `0 valid password found`. Every attempt failed, which is exactly what I 
 
 Wazuh correlated the repeated failures into a single Brute Force finding, mapped to MITRE ATT&CK technique T1110 (Brute Force), tactic TA0006 (Credential Access).
 
+<img width="1904" height="895" alt="image" src="https://github.com/user-attachments/assets/31e1fff8-a6fd-4c8c-9439-ca00407ead00" />
+
+
 The key fields from the alert:
 - `event.action`: authentication-failure (a failed login)
 - `event.outcome`: failure (the attempt did not succeed)
