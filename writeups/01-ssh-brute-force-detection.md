@@ -29,6 +29,8 @@ nano pass.txt
 ```bash
 hydra -l zizou -P pass.txt ssh://192.168.64.10
 ```
+<img width="1050" height="228" alt="image" src="https://github.com/user-attachments/assets/835b58e6-cef7-4277-8f2a-b59f31629788" />
+
 
 Flag logic:
 - `-l` is a single login, `-L` is a list of logins
