@@ -14,9 +14,9 @@ The manager had first booted on a DHCP-assigned address (192.168.64.131). A DHCP
 That deliberate change is what surfaced the certificate problem below : the certificates had been issued for the old address and did not follow the move.
 
 ## The problem
-After moving the manager to the fixed IP, creating an enrollment token failed with:
+After moving the manager to the fixed IP, creating an enrollment token failed with :
 
-ERROR 9025: Enrollment token refused: address not in certificate SAN
+ERROR 9025 : Enrollment token refused: address not in certificate SAN
 
 Agents could not register with the manager.
 
