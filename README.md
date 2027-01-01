@@ -31,7 +31,7 @@ Data flows from the agents to the Wazuh manager, then to the indexer, then to th
 
 - [SSH brute force detection](writeups/01-ssh-brute-force-detection.md): detecting an automated SSH password attack and confirming it failed.
 
-More coming as the lab grows: network segmentation, a network IDS layer with Suricata, and custom detection rules.
+More coming as the lab grows : network segmentation, a network IDS layer with Suricata, and custom detection rules.
 
 ## Tools
 
