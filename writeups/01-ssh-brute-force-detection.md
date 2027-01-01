@@ -34,12 +34,6 @@ Flag logic:
 - `ssh://IP` is the target service and host
 
 Result: `0 valid password found`. Every attempt failed, which is exactly what I wanted: no real compromise, just noise to detect.
-Flag logic:
-- `-l` is a single login, `-L` is a list of logins
-- `-p` is a single password, `-P` is a password list
-- `ssh://IP` is the target service and host
-
-Result: `0 valid password found`. Every attempt failed, which is exactly what I wanted for a detection test: no real compromise, just noise to detect.
 
 ## Detection in Wazuh
 
