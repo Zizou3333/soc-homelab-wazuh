@@ -20,9 +20,9 @@ On Kali, I created a short file of deliberately wrong passwords. For a detection
 
 ```bash
 nano pass.txt
-<img width="200" height="286" alt="image" src="https://github.com/user-attachments/assets/fa34e48a-6af7-41ff-9579-3a18eb04c63f" />
 
 ```
+<img width="200" height="286" alt="image" src="https://github.com/user-attachments/assets/2f1649da-0bd3-4956-bbed-ab488fe8cf35" />
 
 **Step 2: launch the brute force with hydra.**
 
