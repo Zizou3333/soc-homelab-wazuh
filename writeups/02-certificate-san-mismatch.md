@@ -11,7 +11,7 @@ Diagnose and fix a TLS certificate problem that stopped agents from enrolling wi
 ## Why I changed the manager IP
 The manager had first booted on a DHCP-assigned address (192.168.64.131). A DHCP address can change over time, and if the manager's address changes, the agents no longer reach it and enrollment and log forwarding break. To make the setup reliable and easier to access, I gave the manager a fixed address (192.168.64.30).
 
-That deliberate change is what surfaced the certificate problem below: the certificates had been issued for the old address and did not follow the move.
+That deliberate change is what surfaced the certificate problem below : the certificates had been issued for the old address and did not follow the move.
 
 ## The problem
 After moving the manager to the fixed IP, creating an enrollment token failed with:
