@@ -54,6 +54,9 @@ The key fields from the alert:
 - `related.user`: zizou (the targeted account)
 - `@timestamp`: all clustered within seconds, which points to an automated tool
 
+<img width="1152" height="927" alt="Sans titre" src="https://github.com/user-attachments/assets/8eec4245-1ba8-40d5-94b5-0221918fedd4" />
+
+
 Raw log sample: `PAM ... authentication failures; ... rhost=192.168.64.20 user=zizou`
 
 ## Triage and analysis
