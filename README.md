@@ -39,4 +39,4 @@ Wazuh, VMware Workstation, Kali Linux, hydra, nmap, Linux (Ubuntu, Amazon Linux)
 
 ## About me
 
-Former network technician (apprenticeship at Dalia SAS), moving into cybersecurity and SOC analysis. Currently preparing the CompTIA Security+ (SY0-701). This lab is my practice ground and my proof of work.
+Former network technician, moving into cybersecurity and SOC analysis. Currently preparing the CompTIA Security+ (SY0-701). This lab is my practice ground and my proof of work.
